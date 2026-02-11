@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartFlask - Smart Water Tracking</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.png" alt="SmartFlask Logo" class="nav-logo-img">
+        <span>SmartFlask</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#hardware">Hardware</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#app">App</a></li>
+        <li><a href="#download" class="nav-cta">Download</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">IoT-Powered Hydration</div>
+        <h1>Stay Hydrated,<br><span class="gradient-text">Stay Smart</span></h1>
+        <p class="hero-subtitle">
+          SmartFlask is the perfect hydration companion. Pair your IoT-enabled water flask
+          with our app to track your daily water intake in real-time.
+        </p>
+        <div class="hero-actions">
+          <a href="https://apps.apple.com/us/app/smart-flask/id6670409765" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg class="apple-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+            Download on App Store
+          </a>
+          <a href="#hardware" class="btn btn-outline">Explore Hardware</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">Real-time</span>
+            <span class="stat-label">Water Tracking</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">IoT</span>
+            <span class="stat-label">Connected</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">Free</span>
+            <span class="stat-label">On App Store</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="phone-mockup">
+          <img src="images/app_device_view.jpg" alt="SmartFlask App Screenshot">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Features</span>
+        <h2>Everything You Need to<br><span class="gradient-text">Stay Hydrated</span></h2>
+        <p>SmartFlask combines cutting-edge IoT hardware with an intuitive mobile app to make hydration tracking effortless.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3>Real-Time Water Level</h3>
+          <p>Monitor your water level in real-time with millimeter precision using our ToF sensor technology.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </div>
+          <h3>WiFi Connected</h3>
+          <p>Seamless wireless connectivity streams sensor data to the cloud and straight to your phone.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Multi-Device Support</h3>
+          <p>Register and manage multiple SmartFlask devices &mdash; kitchen, office, gym, and more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Secure & Private</h3>
+          <p>Firebase authentication keeps your data safe. Your hydration data is linked only to your account.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Live Status Updates</h3>
+          <p>See online/offline status, last updated timestamps, and device health at a glance.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>Cross-Platform</h3>
+          <p>Built with Flutter for iOS, Android, Web, and Windows. Track hydration on any device.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardware Section (Highlighted) -->
+  <section class="hardware" id="hardware">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hardware</span>
+        <h2>Precision-Engineered<br><span class="gradient-text">Smart Hardware</span></h2>
+        <p>SmartFlask is powered by carefully selected chips and microcontrollers, packed into a custom 3D-printed bottle cap design.</p>
+      </div>
+
+      <!-- Hardware Hero -->
+      <div class="hardware-hero">
+        <div class="hardware-hero-content">
+          <h3>Custom Bottle Cap Assembly</h3>
+          <p>All electronics are integrated into a custom 3D-printed bottle cap that fits standard water bottles. The sealed design keeps components protected while the ToF sensor measures water level vertically from the top of the bottle.</p>
+          <ul class="hardware-highlights">
+            <li>
+              <span class="highlight-dot"></span>
+              Compact form factor fits inside a bottle cap
+            </li>
+            <li>
+              <span class="highlight-dot"></span>
+              Sealed housing prevents water ingress
+            </li>
+            <li>
+              <span class="highlight-dot"></span>
+              3D-printed for rapid prototyping
+            </li>
+          </ul>
+        </div>
+        <div class="hardware-hero-image">
+          <img src="images/bottle_cap.png" alt="SmartFlask 3D-printed bottle cap with integrated sensor">
+        </div>
+      </div>
+
+      <!-- Hardware Components -->
+      <div class="hardware-components">
+        <div class="hw-card hw-card-featured">
+          <div class="hw-card-image">
+            <img src="images/esp32_board.jpg" alt="ESP32 Development Board">
+          </div>
+          <div class="hw-card-badge">Core MCU</div>
+          <h3>ESP32 Microcontroller</h3>
+          <p>The brain of SmartFlask. This powerful dual-core chip handles sensor data processing, WiFi connectivity, and cloud communication &mdash; all in one low-power package.</p>
+          <div class="hw-specs">
+            <div class="hw-spec">
+              <span class="hw-spec-label">Protocol</span>
+              <span class="hw-spec-value">I2C Bus</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">Connectivity</span>
+              <span class="hw-spec-value">WiFi</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">Cloud</span>
+              <span class="hw-spec-value">Particle IoT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hw-card">
+          <div class="hw-card-image">
+            <img src="images/tof_sensor.jpg" alt="VL53L4CD Time-of-Flight Sensor">
+          </div>
+          <div class="hw-card-badge">Sensor</div>
+          <h3>VL53L4CD ToF Sensor</h3>
+          <p>A Time-of-Flight distance sensor chip that uses a 940nm VCSEL laser and SPAD array to measure water level with millimeter precision.</p>
+          <div class="hw-specs">
+            <div class="hw-spec">
+              <span class="hw-spec-label">Type</span>
+              <span class="hw-spec-value">Time-of-Flight</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">Laser</span>
+              <span class="hw-spec-value">940nm VCSEL</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">Power</span>
+              <span class="hw-spec-value">3.3V</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hw-card">
+          <div class="hw-card-image">
+            <img src="images/rgb_led.jpg" alt="RGB LED Module">
+          </div>
+          <div class="hw-card-badge">Indicator</div>
+          <h3>RGB LED Status Light</h3>
+          <p>A multi-color LED provides visual feedback for device status, connectivity, and water level alerts through different color codes.</p>
+          <div class="hw-specs">
+            <div class="hw-spec">
+              <span class="hw-spec-label">Channels</span>
+              <span class="hw-spec-value">R / G / B</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">GPIO</span>
+              <span class="hw-spec-value">D0, D1, D2</span>
+            </div>
+            <div class="hw-spec">
+              <span class="hw-spec-label">Resistors</span>
+              <span class="hw-spec-value">220&#8486;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Firmware Preview -->
+      <div class="firmware-preview">
+        <div class="firmware-content">
+          <h3>Embedded Firmware</h3>
+          <p>The ESP32 runs custom firmware written in C++ using the Particle IoT SDK. It initializes the VL53L4CD sensor over I2C, reads distance measurements in real-time, and publishes data to the Particle Cloud via WiFi.</p>
+          <ul class="hardware-highlights">
+            <li><span class="highlight-dot"></span>VL53L4CD library for high-accuracy ranging</li>
+            <li><span class="highlight-dot"></span>200ms timing budget for best accuracy</li>
+            <li><span class="highlight-dot"></span>Continuous measurement loop with cloud publish</li>
+          </ul>
+        </div>
+        <div class="firmware-image">
+          <img src="images/firmware_code.jpg" alt="SmartFlask ESP32 Firmware Code">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2>From Sensor to<br><span class="gradient-text">Your Screen</span></h2>
+        <p>A three-layer architecture ensures reliable, real-time water level tracking from bottle to app.</p>
+      </div>
+
+      <div class="architecture-flow">
+        <div class="flow-step">
+          <div class="flow-number">1</div>
+          <div class="flow-content">
+            <h3>Sense</h3>
+            <p>The VL53L4CD ToF sensor chip measures the distance to the water surface inside your bottle with millimeter accuracy.</p>
+          </div>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-step">
+          <div class="flow-number">2</div>
+          <div class="flow-content">
+            <h3>Process</h3>
+            <p>The ESP32 microcontroller reads sensor data via I2C, processes it, and transmits it over WiFi to the Particle Cloud.</p>
+          </div>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-step">
+          <div class="flow-number">3</div>
+          <div class="flow-content">
+            <h3>Sync</h3>
+            <p>Particle Cloud triggers a webhook that pushes data to Firebase Realtime Database for instant synchronization.</p>
+          </div>
+        </div>
+        <div class="flow-connector"></div>
+        <div class="flow-step">
+          <div class="flow-number">4</div>
+          <div class="flow-content">
+            <h3>Display</h3>
+            <p>The Flutter app streams data from Firebase and displays your live water level, device status, and history.</p>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- App Screenshots Section -->
+  <section class="app-section" id="app">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The App</span>
+        <h2>Beautiful, Intuitive<br><span class="gradient-text">Interface</span></h2>
+        <p>Designed with simplicity in mind. Register your device, track your water, and stay healthy.</p>
+      </div>
+      <div class="carousel" id="appCarousel">
+        <div class="carousel-track">
+          <div class="carousel-slide prev">
+            <div class="carousel-phone">
+              <img src="images/app_registration.jpg" alt="Device Registration Screen">
+            </div>
+            <div class="carousel-caption">
+              <h4>Register Device</h4>
+              <p>Easily add your SmartFlask by entering the bottle code and a friendly name.</p>
+            </div>
+          </div>
+          <div class="carousel-slide active">
+            <div class="carousel-phone">
+              <img src="images/app_device_view.jpg" alt="Device View Screen">
+            </div>
+            <div class="carousel-caption">
+              <h4>Device Dashboard</h4>
+              <p>View device details, water level percentage, and real-time status at a glance.</p>
+            </div>
+          </div>
+          <div class="carousel-slide next">
+            <div class="carousel-phone">
+              <img src="images/app_water_level.jpg" alt="Water Level Screen">
+            </div>
+            <div class="carousel-caption">
+              <h4>Water Level</h4>
+              <p>Track your exact water level with live sensor readings and refresh on demand.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots">
+            <span class="carousel-dot active" data-index="0"></span>
+            <span class="carousel-dot" data-index="1"></span>
+            <span class="carousel-dot" data-index="2"></span>
+          </div>
+          <button class="carousel-btn carousel-next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder Section -->
+  <section class="founder-section" id="founder">
+    <div class="container">
+      <div class="founder-card">
+        <div class="founder-avatar">
+          <span>CH</span>
+        </div>
+        <div class="founder-content">
+          <span class="section-tag">Meet the Founder</span>
+          <h2>Chloe Hsu</h2>
+          <p class="founder-role">Creator of SmartFlask</p>
+          <p class="founder-bio">
+            Chloe designed and built SmartFlask from the ground up &mdash; from soldering the ESP32 and ToF sensor onto a custom 3D-printed bottle cap, to writing the embedded firmware and developing the cross-platform Flutter app. Driven by a passion for IoT and health tech, she created SmartFlask to solve a simple problem: making it effortless to stay hydrated throughout the day.
+          </p>
+          <div class="founder-tags">
+            <span>IoT Engineering</span>
+            <span>Flutter Development</span>
+            <span>Hardware Design</span>
+            <span>Firebase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA Section -->
+  <section class="download-section" id="download">
+    <div class="download-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="download-content">
+        <img src="images/logo.png" alt="SmartFlask" class="download-logo">
+        <h2>Start Tracking Your<br>Hydration Today</h2>
+        <p>Download SmartFlask for free on the App Store and pair it with your smart water bottle.</p>
+        <a href="https://apps.apple.com/us/app/smart-flask/id6670409765" class="btn btn-download" target="_blank" rel="noopener">
+          <svg class="apple-icon" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+          <span>
+            <small>Download on the</small>
+            <strong>App Store</strong>
+          </span>
+        </a>
+        <div class="download-info">
+          <span>iOS 15.6+</span>
+          <span>Free</span>
+          <span>Health & Fitness</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="SmartFlask" class="footer-logo">
+          <span class="footer-name">SmartFlask</span>
+          <p>Smart Water Tracking</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://codingmind.com/" target="_blank" rel="noopener">Coding Minds</a>
+          <a href="https://sites.google.com/view/chloesmartflask/privacy" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="https://apps.apple.com/us/app/smart-flask/id6670409765" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Coding Minds, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      navToggle.classList.toggle('active');
+    });
+
+    // Close mobile menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        navToggle.classList.remove('active');
+      });
+    });
+
+    // Smooth reveal on scroll
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.feature-card, .hw-card, .flow-step, .hardware-hero, .firmware-preview, .carousel').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    // Carousel with prev/active/next
+    const carousel = document.getElementById('appCarousel');
+    if (carousel) {
+      const slides = carousel.querySelectorAll('.carousel-slide');
+      const dots = carousel.querySelectorAll('.carousel-dot');
+      const prevBtn = carousel.querySelector('.carousel-prev');
+      const nextBtn = carousel.querySelector('.carousel-next');
+      const total = slides.length;
+      let current = 1;
+
+      function updateSlides() {
+        const prevIndex = (current - 1 + total) % total;
+        const nextIndex = (current + 1) % total;
+
+        slides.forEach(s => s.classList.remove('prev', 'active', 'next'));
+        dots.forEach(d => d.classList.remove('active'));
+
+        slides[prevIndex].classList.add('prev');
+        slides[current].classList.add('active');
+        slides[nextIndex].classList.add('next');
+        dots[current].classList.add('active');
+      }
+
+      function goTo(index) {
+        current = (index + total) % total;
+        updateSlides();
+      }
+
+      prevBtn.addEventListener('click', () => goTo(current - 1));
+      nextBtn.addEventListener('click', () => goTo(current + 1));
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => goTo(parseInt(dot.dataset.index)));
+      });
+
+      // Auto-advance every 4 seconds
+      setInterval(() => goTo(current + 1), 4000);
+    }
+  </script>
+
+</body>
+</html>
